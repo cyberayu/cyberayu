@@ -1,24 +1,5 @@
-### I'm not ready yet. Please check back later.
+![A squirrel in headphones works beside a sleeping cat on a rooftop at dusk.](./assets/rooftop.gif)
 
-### Cyber Ayu's GitHub stats
-![Cyber Ayu's GitHub stats](https://github-readme-stats.vercel.app/api?username=cyberayu&show_icons=true&theme=default)
+I'm exploring how **graph compression and symbolic reasoning** can help intelligent systems extract valuable, reusable structures from real-world experience and use them to solve new problems.
 
-### Top Langs
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=cyberayu)](https://github.com/anuraghazra/github-readme-stats)
-
-[//]: # ([![Harlok's WakaTime stats]&#40;https://github-readme-stats.vercel.app/api/wakatime?username=cyberayu&#41;]&#40;https://github.com/anuraghazra/github-readme-stats&#41;)
-
-<!--
-**cyberayu/cyberayu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My long-term goal is to build systems that learn continuously and extend a person's ability to remember, reason, and act.
